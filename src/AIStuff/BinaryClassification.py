@@ -80,3 +80,37 @@ print("-" * 40)
 for raw_input, norm_input, target in zip(dataset, normalized_dataset, targets):
     pred = Activated_Neuron(norm_input, weights, bias)
     print(f"Entrada: {raw_input} | Esperado: {target} | Previsto: {pred:.4f}")
+
+print(f"Biás final: {bias}")
+print(f"Pesos finais: {weights}")
+
+
+
+input1 = [3.5, 65]
+input2 = [5.5, 85]
+input3 = [2.5, 45]
+normalized_input1 = Normalize(input1)
+normalized_input2 = Normalize(input2)
+normalized_input3 = Normalize(input3)
+
+prediction1 = Activated_Neuron(
+    normalized_input1,
+    weights,
+    bias
+)
+
+prediction2 = Activated_Neuron(
+    normalized_input2,
+    weights,
+    bias
+)
+
+prediction3 = Activated_Neuron(
+    normalized_input3,
+    weights,
+    bias
+)
+
+print(f"Previsão 1: {prediction1:.4f}")
+print(f"Previsão 2: {prediction2:.4f}")
+print(f"Previsão 3: {prediction3:.4f}")
